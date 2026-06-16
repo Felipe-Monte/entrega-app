@@ -1,5 +1,6 @@
-import { Calendar, Package, Search } from 'lucide-react';
+import { Package, Search } from 'lucide-react';
 import { Input } from './input';
+import { DateFilter } from './date-filter';
 
 export function Header() {
   return (
@@ -20,29 +21,7 @@ export function Header() {
 
       <div className="px-4 py-3 bg-background flex flex-col gap-3">
         <Input icon={Search} placeholder="Buscar por remetente..." />
-
-        <div className="grid grid-cols-2 gap-3">
-          <div className="flex flex-col gap-1">
-            <span className="text-[10px] font-semibold text-secondary tracking-wider">
-              De
-            </span>
-            <Input
-              type="date"
-              icon={Calendar}
-              className="w-full text-secondary"
-            />
-          </div>
-          <div className="flex flex-col gap-1">
-            <span className="text-[10px] font-semibold text-secondary  tracking-wider">
-              Até
-            </span>
-            <Input
-              type="date"
-              icon={Calendar}
-              className="w-full text-secondary"
-            />
-          </div>
-        </div>
+        <DateFilter />
       </div>
     </div>
   );
