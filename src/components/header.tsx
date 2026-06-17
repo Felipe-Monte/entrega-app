@@ -1,11 +1,11 @@
 import { Package, Search } from 'lucide-react';
-import { Input } from './input';
 import { DateFilter } from './date-filter';
+import { Input } from './input';
 
 export function Header() {
   return (
     <div className="sticky top-0 z-50 bg-background flex flex-col border-b border-border">
-      <header className="px-4 py-3 flex items-center gap-3 border-b border-border bg-background">
+      <header className="px-4 py-3 flex items-center gap-3 bg-background">
         <div className="bg-primary size-9 rounded-lg flex items-center justify-center shadow-sm">
           <Package className="text-primary-foreground size-5" />
         </div>
