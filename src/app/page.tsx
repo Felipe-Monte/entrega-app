@@ -1,21 +1,27 @@
+import { ButtonAdd } from '@/components/buttton-add';
 import { CardList } from '@/components/card-list';
-import { Plus } from 'lucide-react';
 import { Header } from '../components/header';
 
 export default function Home() {
   return (
-    <div className="max-w-4xl mx-auto w-full pb-20">
+    <div className="flex flex-col h-screen max-w-4xl mx-auto w-full">
       <Header />
 
-      <div className="p-3">
+      <div className="flex-1 overflow-y-auto p-3 flex flex-col gap-3">
+        <CardList />
+        <CardList />
+        <CardList />
+        <CardList />
+        <CardList />
+        <CardList />
+        <CardList />
+        <CardList />
+        <CardList />
         <CardList />
       </div>
 
-      <div className="fixed bottom-0 left-0 right-0 border-t border-border bg-background p-4 z-50">
-        <button className="w-full bg-primary text-primary-foreground font-semibold py-3 px-4 rounded-xl text-sm flex items-center justify-center gap-2 cursor-pointer">
-          <Plus className="size-4" />
-          Adicionar Entrega
-        </button>
+      <div className="border-t border-border bg-background p-4">
+        <ButtonAdd />
       </div>
     </div>
   );

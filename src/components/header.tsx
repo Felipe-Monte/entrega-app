@@ -19,7 +19,7 @@ export function Header() {
         </div>
       </header>
 
-      <div className="px-4 py-3 bg-background flex flex-col gap-3">
+      <div className="px-4 pb-3 bg-background flex flex-col gap-3">
         <Input icon={Search} placeholder="Buscar por remetente..." />
         <DateFilter />
       </div>
