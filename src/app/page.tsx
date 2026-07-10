@@ -7,7 +7,7 @@ export default function Home() {
     <div className="flex flex-col h-screen max-w-4xl mx-auto w-full">
       <Header />
 
-      <div className="flex-1 overflow-y-auto p-3 flex flex-col gap-3">
+      <div className="flex-1 overflow-y-auto scroll-smooth p-3 flex flex-col gap-3">
         <CardList />
         <CardList />
         <CardList />
