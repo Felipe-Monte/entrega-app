@@ -1,10 +1,10 @@
-"use client";
+'use client';
 
-import { useState } from 'react';
+import { BottomSheet } from '@/components/bottom-sheet';
 import { ButtonAdd } from '@/components/buttton-add';
 import { CardList } from '@/components/card-list';
+import { useState } from 'react';
 import { Header } from '../components/header';
-import { BottomSheet } from '@/components/bottom-sheet';
 
 export default function Home() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -14,16 +14,9 @@ export default function Home() {
       <Header />
 
       <div className="flex-1 overflow-y-auto scroll-smooth p-3 flex flex-col gap-3">
-        <CardList />
-        <CardList />
-        <CardList />
-        <CardList />
-        <CardList />
-        <CardList />
-        <CardList />
-        <CardList />
-        <CardList />
-        <CardList />
+        <CardList id="1" />
+        <CardList id="2" />
+        <CardList id="3" />
       </div>
 
       <div className="border-t border-border bg-background p-4">
@@ -34,4 +27,3 @@ export default function Home() {
     </div>
   );
 }
-

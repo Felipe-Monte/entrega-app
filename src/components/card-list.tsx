@@ -1,9 +1,17 @@
 import { ArrowRight, Calendar, Clock, MapPin, Package } from 'lucide-react';
+import Link from 'next/link';
 
-export function CardList() {
+interface CardListProps {
+  id: string;
+}
+
+export function CardList({ id }: CardListProps) {
   return (
     <div className="flex flex-col gap-3">
-      <div className="flex items-center justify-between p-4 bg-background border border-border rounded-xl shadow-sm hover:border-secondary transition-all duration-200">
+      <Link
+        href={`/detalhes/${id}`}
+        className="flex items-center justify-between p-4 bg-background border border-border rounded-xl shadow-sm hover:border-secondary transition-all duration-200"
+      >
         <div className="flex items-center gap-3">
           <div className="flex items-center justify-center size-10 rounded-lg bg-primary text-primary-foreground shadow-sm">
             <Package className="size-5" />
@@ -38,7 +46,7 @@ export function CardList() {
           <Clock className="size-3.5" />
           <span>Pendente</span>
         </div>
-      </div>
+      </Link>
     </div>
   );
 }
