@@ -1,4 +1,5 @@
-import { ArrowLeft } from 'lucide-react';
+import { PhotoUpload } from '@/components/photo-upload';
+import { ArrowLeft, Truck } from 'lucide-react';
 import Link from 'next/link';
 
 interface DetalhesProps {
@@ -32,12 +33,15 @@ export default async function DetalhesPage({ params }: DetalhesProps) {
       {/* Conteúdo Principal */}
       <main className="flex-1 overflow-y-auto p-4 flex flex-col gap-4">
         <div className="bg-background border border-border rounded-xl p-5 shadow-sm">
-          <h2 className="text-sm font-semibold text-primary mb-2">
-            Informações
-          </h2>
-          <p className="text-xs text-secondary">
-            Dados e histórico da entrega #{id} serão carregados aqui.
-          </p>
+          <div className="flex items-center gap-3 mb-4">
+            <div className="flex items-center justify-center size-10 rounded-lg bg-neutral-100 text-primary shadow-sm">
+              <Truck className="size-5" />
+            </div>
+            <h2 className="text-sm font-semibold text-primary">
+              Saída do depósito
+            </h2>
+          </div>
+          <PhotoUpload placeholder="Tirar foto de saída" />
         </div>
       </main>
     </div>

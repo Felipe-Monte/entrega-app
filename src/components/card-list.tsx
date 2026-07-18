@@ -13,7 +13,7 @@ export function CardList({ id }: CardListProps) {
         className="flex items-center justify-between p-4 bg-background border border-border rounded-xl shadow-sm hover:border-secondary transition-all duration-200"
       >
         <div className="flex items-center gap-3">
-          <div className="flex items-center justify-center size-10 rounded-lg bg-neutral-100 text-secondary shadow-sm">
+          <div className="flex items-center justify-center size-10 rounded-lg bg-neutral-100 text-primary shadow-sm">
             <Package className="size-5" />
           </div>
 
