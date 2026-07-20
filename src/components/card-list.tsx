@@ -1,11 +1,12 @@
-import { ArrowRight, Calendar, Clock, MapPin, Package } from 'lucide-react';
+import { ArrowRight, Calendar, Clock, MapPin, Package, Route } from 'lucide-react';
 import Link from 'next/link';
 
 interface CardListProps {
   id: string;
+  mes?: string;
 }
 
-export function CardList({ id }: CardListProps) {
+export function CardList({ id, mes = '06' }: CardListProps) {
   return (
     <div className="flex flex-col gap-3">
       <Link
@@ -38,6 +39,11 @@ export function CardList({ id }: CardListProps) {
               <span>Mossoró</span>
               <ArrowRight className="size-3 text-secondary/60" />
               <span>Natal RN</span>
+            </div>
+
+            <div className="flex items-center gap-1 text-xs text-secondary/80 mt-0.5">
+              <Route className="size-3.5 text-secondary/50" />
+              <span>Rota do Mês: {mes}</span>
             </div>
           </div>
         </div>

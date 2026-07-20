@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { Input } from './input';
-import { User, MapPin } from 'lucide-react';
+import { User, MapPin, Calendar } from 'lucide-react';
 
 interface BottomSheetProps {
   isOpen: boolean;
@@ -89,6 +89,17 @@ export function BottomSheet({ isOpen, onClose }: BottomSheetProps) {
                 <label className="text-xs font-semibold text-secondary">Destino</label>
                 <Input icon={MapPin} placeholder="Ex: Natal" />
               </div>
+            </div>
+
+            <div className="flex flex-col gap-1.5">
+              <label className="text-xs font-semibold text-secondary">Mercadoria referente ao mês</label>
+              <Input 
+                type="number" 
+                min={1} 
+                max={12} 
+                icon={Calendar} 
+                placeholder="Ex: 6" 
+              />
             </div>
 
             <button
