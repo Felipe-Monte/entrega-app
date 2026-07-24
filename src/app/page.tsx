@@ -11,7 +11,7 @@ export default function Home() {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
-    <div className="flex flex-col h-screen max-w-4xl mx-auto w-full">
+    <div className="flex flex-col h-dvh max-w-4xl mx-auto w-full overflow-hidden">
       <SplashScreen duration={2000} />
       <Header />
 
