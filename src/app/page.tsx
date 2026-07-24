@@ -3,6 +3,7 @@
 import { BottomSheet } from '@/components/bottom-sheet';
 import { ButtonAdd } from '@/components/buttton-add';
 import { CardList } from '@/components/card-list';
+import { SplashScreen } from '@/components/splash-screen';
 import { useState } from 'react';
 import { Header } from '../components/header';
 
@@ -11,6 +12,7 @@ export default function Home() {
 
   return (
     <div className="flex flex-col h-screen max-w-4xl mx-auto w-full">
+      <SplashScreen duration={2000} />
       <Header />
 
       <div className="flex-1 overflow-y-auto scroll-smooth p-3 flex flex-col gap-3">
