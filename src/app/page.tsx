@@ -19,6 +19,13 @@ export default function Home() {
         <CardList id="1" />
         <CardList id="2" />
         <CardList id="3" />
+        <CardList id="4" />
+        <CardList id="5" />
+        <CardList id="6" />
+        <CardList id="7" />
+        <CardList id="8" />
+        <CardList id="9" />
+        <CardList id="10" />
       </div>
 
       <div className="border-t border-border bg-background p-4">

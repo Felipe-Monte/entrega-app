@@ -40,17 +40,19 @@ export function CardList({ id, mes = '06' }: CardListProps) {
               <ArrowRight className="size-3 text-secondary/60" />
               <span>Natal RN</span>
             </div>
-
-            <div className="flex items-center gap-1 text-xs text-secondary/80 mt-0.5">
-              <Route className="size-3.5 text-secondary/50" />
-              <span>Rota do Mês: {mes}</span>
-            </div>
           </div>
         </div>
 
-        <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-secondary/10 text-secondary border border-border">
-          <Clock className="size-3.5" />
-          <span>Pendente</span>
+        <div className="flex flex-col items-end gap-2">
+          <div className="flex items-center gap-1 text-xs text-secondary/80">
+            <Route className="size-3.5 text-secondary/50" />
+            <span>Rota do Mês: {mes}</span>
+          </div>
+
+          <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-secondary/10 text-secondary border border-border">
+            <Clock className="size-3.5" />
+            <span>Pendente</span>
+          </div>
         </div>
       </Link>
     </div>
